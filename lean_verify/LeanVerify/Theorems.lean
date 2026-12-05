@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms zenithx_reentrancy_blocked
+#print axioms zenithx_underpaid_rejected
+#print axioms zenithx_zero_owner_rejected
+#print axioms zenithx_mint_preserves_cap
+#print axioms zenithx_mint_conserves_supply_diff
+end LeanVerify
